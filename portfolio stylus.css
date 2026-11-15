@@ -626,18 +626,21 @@ img {
         grid-template-columns: 1fr;
         gap: 2rem;
         row-gap: 3rem;
+        min-height: 300px;
     }
 
 .projetos-box {
         grid-template-columns: 1fr;
         gap: 2rem;
         row-gap: 3rem;
+        min-height: 300px;
     }
 
 .trabalhos-educacionais-box {
         grid-template-columns: 1fr;
         gap: 2rem;
         row-gap: 3rem;
+        min-height: 300px;
     }
 
 }
